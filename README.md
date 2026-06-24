@@ -1,0 +1,2 @@
+# CopyrightIQ
+Copyright
